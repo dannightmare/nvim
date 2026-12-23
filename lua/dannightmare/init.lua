@@ -1,6 +1,7 @@
 require("dannightmare.set")
 require("dannightmare.remap")
 require("dannightmare.lazy_init")
+require("dannightmare.claude")
 
 -- DO.not
 -- DO NOT INCLUDE THIS
