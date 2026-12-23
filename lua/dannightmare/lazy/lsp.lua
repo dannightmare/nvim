@@ -67,6 +67,7 @@ return {
                 "gopls",         -- pacman: gopls
                 "pylsp",         -- pacman: python-lsp-server
                 "clangd",        -- pacman: clang
+                "ts_ls",         -- pacman: typescript-language-server typescript
             }
 
             -- Shared settings for every server
